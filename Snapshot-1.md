@@ -1,6 +1,6 @@
 
 # Identify completed activities. 
-- Ganett Chart 
+- [Gantt Chart ](https://docs.google.com/spreadsheets/d/1Q8mGrX51MpDagTPo1glQmUjoF4Quuy9n0SrWQE81jAM/edit?usp=sharing)
 - Beginning framework of Chrome Extension
 - Updated directory
 - Updated project artifacts
