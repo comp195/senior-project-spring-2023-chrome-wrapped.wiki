@@ -7,5 +7,7 @@
 # List activities behind schedule
 - No activities currently behind schedule
 # Specify tasks to be completed for next snapshot
-**-TO BE NOTED BEFORE SUBMISSION**
+- Window layout and basic functionalities
+- Browsing history API + CSV
 # List challenges, concerns, blockers impeding the project from moving forward.
+- Getting the API to work
