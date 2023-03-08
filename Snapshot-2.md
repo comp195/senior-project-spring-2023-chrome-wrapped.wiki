@@ -15,7 +15,10 @@
    - Show the data based on 1 day, 3days, week, or month's worth of history
 - Work on the Details Tab
    - Search website
-   - Present last time user visited, visit count, different sub links
+   - Present details of website
+      - Last time user visited
+      - Visit count
+      - Different sub links
 - Work on the Trends
    - Heat maps of usage
 
