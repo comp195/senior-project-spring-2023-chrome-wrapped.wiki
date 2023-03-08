@@ -1,14 +1,23 @@
-# Identify completed activities. 
+# Gantt Chart
 - [Gantt Chart ](https://docs.google.com/spreadsheets/d/1Q8mGrX51MpDagTPo1glQmUjoF4Quuy9n0SrWQE81jAM/edit?usp=sharing)
+
+# Identify completed activities. 
 - Window Functionality + Tabs
 - Window + Tabs CSS styling
-- Graph rendering
+- Graph rendering of Top 5 visited websites based on visit counts using Chart js
+- Access history using the API
 
 # List activities behind schedule
 - No activities currently behind schedule
 
 # Specify tasks to be completed for next snapshot
-- 
+- Work on the Overview
+   - Show the data based on 1 day, 3days, week, or month's worth of history
+- Work on the Details Tab
+   - Search website
+   - Present last time user visited, visit count, different sub links
+- Work on the Trends
+   - Heat maps of usage
 
 # List challenges, concerns, blockers impeding the project from moving forward.
-- Getting the API to work
+- Figuring out how to get a specific range of history data and displaying it
