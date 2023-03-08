@@ -12,7 +12,7 @@
 
 # Specify tasks to be completed for next snapshot
 - Work on the Overview
-   - Show the data based on 1 day, 3 days, week, or month's worth of history
+   - Show the data based on 1 day, 3 days, 1 week, or 1 month's worth of history
 - Work on the Details Tab
    - Search website
    - Present details of website
