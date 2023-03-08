@@ -1,6 +1,7 @@
+# Gantt Chart
+- [Gantt Chart ](https://docs.google.com/spreadsheets/d/1Q8mGrX51MpDagTPo1glQmUjoF4Quuy9n0SrWQE81jAM/edit?usp=sharing)
 
 # Identify completed activities. 
-- [Gantt Chart ](https://docs.google.com/spreadsheets/d/1Q8mGrX51MpDagTPo1glQmUjoF4Quuy9n0SrWQE81jAM/edit?usp=sharing)
 - Beginning framework of Chrome Extension
 - Updated directory
 - Created Gantt Chart
