@@ -4,8 +4,8 @@
 # Identify completed activities. 
 - Window Functionality + Tabs
 - Window + Tabs CSS styling
-- Graph rendering of Top 5 visited websites based on visit counts using Chart js
 - Access history using the API
+- Graph rendering of Top 5 visited websites based on visit counts using Chart js
 
 # List activities behind schedule
 - No activities currently behind schedule
@@ -21,6 +21,10 @@
       - Different sub links
 - Work on the Trends
    - Heat maps of usage
+- Work on Options
+   - Filter explicit content
+   - Adjust number of top websites showcased
+   - Color Scheme
 
 # List challenges, concerns, blockers impeding the project from moving forward.
 - Figuring out how to get a specific range of history data and displaying it
