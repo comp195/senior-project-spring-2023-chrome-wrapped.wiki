@@ -6,6 +6,8 @@
 - Window + Tabs CSS styling
 - Access history using the API
 - Graph rendering of Top 5 visited websites based on visit counts using Chart js
+- Overview will showcase the top 5 websites by domain (separate function)
+- Details view allows the user to search through all websites 
 
 # List activities behind schedule
 - No activities currently behind schedule
