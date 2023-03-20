@@ -20,7 +20,8 @@
       - Visit count
       - Different sub links
 - Work on the Trends
-   - Heat maps of usage
+   - Heat maps of usage/Active  Times based on times of website access
+      - Bar plot or Scatter plot
 - Work on Options
    - Filter explicit content
    - Adjust number of top websites showcased
