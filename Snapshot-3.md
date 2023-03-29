@@ -3,20 +3,23 @@
 
 # Identify completed activities. 
 - Work on the Overview
-   - Show the data based on 1 day, 3 days, 1 week, or 1 month's worth of history
+   - Show the data based a specific time frame (1 day, 3 days, 1 week, 1 month, or 90 days)
+   - Select the number of websites to showcase (Top 5, 10, 15 most visited sites)
 - Work on the Details Tab
    - Search website by substring
    - Present details of website
       - Visit count
+      - Last time user visited
 - Work on Trends tab
    - Bar chart is set up (Not linked to specific data yet)
 
 # List activities behind schedule
 - Details Tab
-      - Last time user visited
       - Display different sub links
 
 # Specify tasks to be completed for next snapshot
+- Work on the Details
+   - 
 - Work on the Trends
    - Bar Chart of Active Times based on times of website access
       - Stacked bar chart to showcase different trends per week
@@ -27,4 +30,5 @@
    - 
 
 # List challenges, concerns, blockers impeding the project from moving forward.
+- Working on the functionality of the onClick event when section of ring chart is clicked on
 - 
