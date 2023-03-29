@@ -14,8 +14,7 @@
    - Bar chart is set up (Not linked to specific data yet)
 
 # List activities behind schedule
-- Details Tab
-      - Display different sub links
+- No activities currently behind schedule
 
 # Specify tasks to be completed for next snapshot
 - Work on the Details
