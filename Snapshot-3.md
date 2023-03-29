@@ -19,7 +19,7 @@
 
 # Specify tasks to be completed for next snapshot
 - Work on the Details
-   - 
+   - Display different sub links based on most recent and most visited
 - Work on the Trends
    - Bar Chart of Active Times based on times of website access
       - Stacked bar chart to showcase different trends per week
