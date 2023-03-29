@@ -29,5 +29,4 @@
    - Color Scheme
 
 # List challenges, concerns, blockers impeding the project from moving forward.
-- Working on the functionality of the onClick event when section of ring chart is clicked on
-- 
+- Working on the functionality of the onClick event when section of ring chart is clicked on to switch to details tab
