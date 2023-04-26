@@ -4,14 +4,10 @@
 # Identify completed activities. 
 - Final draft of Chrome-Wrapped extension
 - Final draft of presentation board
-- Uploaded Extension to webstore
+- Uploaded extension to webstore
+- Gannet chart fully completed
 
-# List activities behind schedule
-- No activities currently behind schedule
-
-# Specify tasks to be completed for next snapshot
-- Finishing touches to About Tab
-- Finalize Presentation
-
-# List challenges, concerns, blockers impeding the project from moving forward.
-- Waiting for our extension to successfully upload on to the Chrome Extension Store
+# Potential future work
+- History data export/importing
+- Pattern analysis algorithm
+- Increased history data storage, 90+ day storage
