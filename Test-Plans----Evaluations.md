@@ -31,3 +31,21 @@ Cases:
 
 ### Results:
 Functional on all systems and no issues with API calls
+
+## Test 4: Run extension on various browsers
+Cases:
+> - Chrome 
+> - Edge
+> - Opera
+> - Safari
+> - FireFox
+
+### Results:
+Successful:
+- Chrome 
+- Edge
+- Opera 
+
+Not compatible:
+- Safari
+- FireFox 
