@@ -7,7 +7,7 @@
 # Identify completed activities. 
 - Final draft of Chrome-Wrapped extension
 - Final draft of presentation board
-- Uploaded extension to webstore
+- Uploaded extension to web store
 - Gannet chart fully completed
 
 # Potential future work
